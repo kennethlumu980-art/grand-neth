@@ -1,0 +1,38 @@
+[
+  {
+    "name": "water",
+    "amount": 12000.0
+  },
+  {
+    "name": "milk",
+    "amount": 5500.0
+  },
+  {
+    "name": "rice",
+    "amount": -78800.0
+  },
+  {
+    "name": "melon",
+    "amount": 45000.0
+  },
+  {
+    "name": "meat",
+    "amount": -90000.0
+  },
+  {
+    "name": "salt",
+    "amount": -900.0
+  },
+  {
+    "name": "oil",
+    "amount": 7500.0
+  },
+  {
+    "name": "90",
+    "amount": 90.0
+  },
+  {
+    "name": "89",
+    "amount": 45000.0
+  }
+]
